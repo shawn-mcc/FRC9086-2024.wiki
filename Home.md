@@ -9,3 +9,4 @@ This site will document the requirements and design intent for our software deve
 4.  [Modules](https://github.com/shawn-mcc/FRC9086-2024/wiki/_modules)              -  describes individual modules along with their development and maintenance
 5.  [Testing](https://github.com/shawn-mcc/FRC9086-2024/wiki/_testing)                -  describes a battery of unit tests to be performed with major software revisions
 6.  [Blog](https://github.com/shawn-mcc/FRC9086-2024/wiki/_blog)                 -  day to day development history
+7.  [Drive System](https://github.com/WackyTubeman/FRC9086-StandardSwerveControl/tree/main) -  new (easier to use) drive system operating code
